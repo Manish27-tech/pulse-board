@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: PulseBoard
+version: 1.0.0
+authors:
+  - family-names: Pandey
+    given-names: Manish
+license: MIT
